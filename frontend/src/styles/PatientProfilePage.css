@@ -1,0 +1,131 @@
+.profile-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding-left: 20vw;
+    padding-top: 40px;
+
+}
+
+.patient-name-container {
+    display: flex;
+    align-items: center;
+    padding: 10px 5px;
+}
+
+.avatar-container {
+    width: 100px;
+    height: 100px;
+    padding: 5px;
+    border-radius: 50%;
+    background-color: #ee5646;
+    border: 4px solid #f87e49;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 15px;
+
+}
+
+.user-avatar {
+    width: 70px;
+    height: 70px;
+}
+
+.user-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.user-name {
+    font-size: 25px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.user-role {
+    margin-top: 15px;
+}
+
+.role-badge {
+    background-color: #27ae60;
+    color: #fff;
+    padding: 5px 12px;
+    border-radius: 12px;
+    font-size: 14px;
+}
+
+.patient-profile-file {
+    display: flex;
+    flex-direction: column;
+}
+
+.patient-profile-canvas {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: #ffffff;
+    width: 60vw;
+    height: 62vh;
+    border: 4px solid #949494;
+    border-radius: 10px 0px 10px 10px;
+    overflow-y: auto;
+}
+
+.patient-profile-selection {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+}
+
+.selection-btn {
+    background-color: #EEEEEE;
+    border-radius: 10px;
+    border-bottom-left-radius: 0px;
+    border-bottom-right-radius: 0px;
+    padding: 0px 5px;
+    border: 4px solid #949494;
+    border-bottom: none;
+    border-left: none;
+}
+
+.selection-btn-health-records {
+    background-color: #EEEEEE;
+    border-radius: 10px;
+    border-bottom-left-radius: 0px;
+    border-bottom-right-radius: 0px;
+    padding: 0px 5px;
+    border: 4px solid #949494;
+    border-bottom: none;
+    border-left: none;
+}
+
+.selection-btn-user-info{
+    background-color: #EEEEEE;
+    border-radius: 10px;
+    border-bottom-left-radius: 0px;
+    border-bottom-right-radius: 0px;
+    padding: 0px 5px;
+    border: 4px solid #949494;
+    border-bottom: none;
+}
+
+.highlight{
+    background-color: #3588db;
+    border-radius: 10px;
+    border-bottom-left-radius: 0px;
+    border-bottom-right-radius: 0px;
+    padding: 0px 5px;
+    border: 4px solid #949494;
+    border-bottom: none;
+}
+
+.highlight h3 {
+    color: white;
+}
+
+.btn-text {
+    color: #CECECE;
+}

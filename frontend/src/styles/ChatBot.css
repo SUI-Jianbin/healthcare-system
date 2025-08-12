@@ -1,0 +1,84 @@
+.bg {
+    display: flex;
+    flex-direction: column;
+    width: 100vw;
+    height: 90.2vh;
+    background-image: url('../mockup/background.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    overflow: hidden;
+}
+
+.messageContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: baseline;
+    overflow-y: auto;
+    padding: 60px;
+
+}
+
+.chatbot-message {
+    max-width: 80%;
+    margin: 5px;
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    width: 100%;
+    padding: 20px;
+
+}
+
+.question {
+    margin-top: 30px;
+    margin-left: auto;
+    background-color: #3498db;
+    color: white;
+    justify-content:flex-end ;
+    margin-bottom: 30px;
+
+}
+
+.answer {
+    margin-right: auto;
+    background-color: #97a7a7;
+    color: white;
+    justify-content:flex-start;
+}
+
+.inputArea {
+    flex : 0 1 10%;
+    display: flex;
+    padding: 10px;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.5);
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
+
+input[type="text"] {
+    flex: 1;
+    padding: 8px 10px;
+    border: none;
+    border-radius: 20px;
+}
+
+button {
+    padding: 8px 15px;
+    margin-left: 10px;
+    background-color: #2ecc71;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.question-text {
+    padding: 0;
+    margin: 0;
+    color: black;
+
+}

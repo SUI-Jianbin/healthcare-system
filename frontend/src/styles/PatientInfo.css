@@ -1,0 +1,60 @@
+.patient-info-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+}
+
+.info-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #f0f9f1;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.info-label {
+    font-weight: bold;
+    color: white;
+    background-color: #27ae60;
+    border-radius: 12px;
+    padding: 5px 10px;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.info-value {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.description-container {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    min-height: 40vh;
+}
+
+.description {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.empty-box {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}

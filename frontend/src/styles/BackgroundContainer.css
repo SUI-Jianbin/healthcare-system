@@ -1,0 +1,10 @@
+.background-container {
+    width: 100vw;
+    height: 100vh;
+    background-image: url('../mockup/background.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: absolute;
+    z-index: -1;
+}

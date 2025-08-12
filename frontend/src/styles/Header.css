@@ -1,0 +1,63 @@
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #e6e1cd;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.icon-left, .icon-right {
+    display: flex;
+    align-items: flex-start;
+    max-width: 50vw;
+}
+
+.icon-left .show-class{
+    position: absolute;
+}
+
+.icon {
+    width: 42px;
+    height: 42px;
+}
+
+.user-icon {
+    width: 45px;
+    height: 45px;
+}
+
+.message {
+    font-size: 20px;
+    font-weight: bold;
+    color: #000;
+    background-color: #fff;
+    border-radius: 10px;
+    margin-left: 10px;
+    padding: 10px 15px;
+}
+
+.news-title {
+    font-size: 15px;
+    margin: 0;
+    margin-top: 2px;
+    color: red;
+}
+
+.news-content {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.news-content p {
+    font-size: 15px;
+}
+
+span {
+    font-size: 15px;
+}
+
+.news-content-url {
+    font-size: 15px;
+    color: #007bff;
+}

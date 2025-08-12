@@ -1,0 +1,115 @@
+.patient-appointment-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    width: 98.8vw;
+    height: 86.8vh;
+    background-image: url('../mockup/background.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow: hidden;
+    padding-top: 20px;
+}
+
+.title {
+    color: #ffffff;
+    font-size: 2rem;
+    text-align: center;
+    width: 100%;
+    margin-bottom: 20px;
+    margin-top: 0;
+}
+
+.doctor-selection {
+    width: 80%;
+    margin: 0 auto 20px;
+}
+
+.doctor-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 10px;
+    border-radius: 10px;
+    overflow-y: auto;  /* Allows scrolling within the doctor list */
+}
+
+.doctor-list li {
+    padding: 10px;
+    margin-bottom: 5px;
+    background-color: #3498db;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.doctor-list li:hover {
+    background-color: #247cb7;
+}
+
+.date-picker-container {
+    width: 60%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.time-slots {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-top: 10px;
+}
+
+.time-slot {
+    background-color: #3498db;
+    color: white;
+    border-radius: 5px;
+    padding: 8px 16px;
+    margin: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.time-slot.selected {
+    background-color: #2980b9;
+}
+
+.input-area {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.input-field {
+    flex: 1;
+    padding: 8px 10px;
+    border: none;
+    border-radius: 20px;
+}
+
+.button {
+    padding: 10px 15px;
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: #27ae60;
+}

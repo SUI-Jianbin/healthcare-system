@@ -1,0 +1,63 @@
+.patient-function-modules-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 88vh;
+    margin: 0 20%;
+
+}
+
+.patient-function-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease;
+}
+
+.patient-function-card:hover {
+    transform: scale(1.2);
+}
+
+.module-icon-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    padding: 25px;
+}
+
+.pink {
+    background-color: #f593dc;
+}
+
+.green {
+    background-color: #58d02c;
+}
+
+.blue {
+    background-color: #137ac4;
+}
+
+.appointment-icon {
+    width: 90px;
+    height: 90px;
+}
+
+.icon-text {
+    margin-top: 15px;
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    color: #000000;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.patient-function-card:hover .icon-text {
+    color: #ffffff;
+}
+
+.icon-text p {
+    margin: 0;
+    font-size: 20px;
+}

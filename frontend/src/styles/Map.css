@@ -1,0 +1,43 @@
+map-button {
+    margin-top: 10px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.google-map {
+
+    height: 600px;
+    width: 80%;
+    margin: 20px auto auto;
+}
+
+.loading {
+    color: white;
+    font-size: larger;
+    padding-left: 10px;
+}
+
+.centered-button {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    margin-top: 20px; /* Space between the map and the button */
+}
+
+.centered-button button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.centered-button button:hover {
+    background-color: #218838;
+}
